@@ -28,13 +28,30 @@ $ poetry run aoc new 2
 -----
 
 
+## 2026
+
+| Day                                        | Name                    |                       Solution                        | Stars |
+| :----------------------------------------- | :---------------------- | :---------------------------------------------------: | :---: |
+| [01](https://adventofcode.com/2026/day/1) | Dusty Shed | [aoc/2026/day/_01/_2026.py](/aoc/2026/day_01_2026.py) | ⭐⭐ |
+
+
+## 2025
+
+| Day                                        | Name                    |                       Solution                        | Stars |
+| :----------------------------------------- | :---------------------- | :---------------------------------------------------: | :---: |
+| [01](https://adventofcode.com/2025/day/1) | Secret Entrance | [aoc/2025/day/_01/_2025.py](/aoc/2025/day_01_2025.py) |  |
+| [02](https://adventofcode.com/2025/day/1) | Secret Entrance | [aoc/2025/day/_01/_2025.py](/aoc/2025/day_01_2025.py) |  |
+| [03](https://adventofcode.com/2025/day/1) | Secret Entrance | [aoc/2025/day/_01/_2025.py](/aoc/2025/day_01_2025.py) |  |
+| [04](https://adventofcode.com/2025/day/1) | Gift Shop | [aoc/2025/day/_01/_2025.py](/aoc/2025/day_01_2025.py) |  |
+| [05](https://adventofcode.com/2025/day/1) | Lobby | [aoc/2025/day/_01/_2025.py](/aoc/2025/day_01_2025.py) |  |
+
+
 ## 2024
 
 | Day                                        | Name                    |                       Solution                        | Stars |
 | :----------------------------------------- | :---------------------- | :---------------------------------------------------: | :---: |
 | [01](https://adventofcode.com/2024/day/1) | Historian Hysteria | [aoc/2024/day/_01/_2024.py](/aoc/2024/day_01_2024.py) |  |
 | [02](https://adventofcode.com/2024/day/1) | Red-Nosed Reports | [aoc/2024/day/_01/_2024.py](/aoc/2024/day_01_2024.py) |  |
-| [03](https://adventofcode.com/2024/day/1) | lol | [aoc/2024/day/_01/_2024.py](/aoc/2024/day_01_2024.py) |  |
 
 
 ## 2023
